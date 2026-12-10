@@ -174,43 +174,19 @@
     .nav-toggle.open span:nth-child(2) { opacity: 0; }
     .nav-toggle.open span:nth-child(3) { transform: translateY(-10px) rotate(-45deg); background: var(--color-red); }
 
-    /* Delicate fairy-light garland along bottom edge of header (zero height impact) */
-    .header-lights {
+    /* Dennengroene kerstkrans-slinger langs de onderrand van de header */
+    .header-garland {
       position: absolute;
       left: 0;
       right: 0;
-      bottom: -4px;
-      height: 8px;
+      bottom: -15px;
+      height: 18px;
       pointer-events: none;
-      overflow: hidden;
-    }
-    .header-lights-wire {
-      position: absolute;
-      top: 2px;
-      left: 0;
-      right: 0;
-      height: 1px;
-      background: linear-gradient(90deg, transparent 0%, rgba(22, 61, 44, 0.45) 10%, rgba(22, 61, 44, 0.45) 90%, transparent 100%);
-    }
-    .header-lights-row {
-      display: flex;
-      justify-content: space-around;
-      align-items: center;
-      padding: 0 24px;
-    }
-    .light-bulb {
-      width: 5px;
-      height: 5px;
-      border-radius: 50%;
-      animation: gentleTwinkle 3.2s ease-in-out infinite;
-    }
-    .bulb-gold { background: #ebd074; box-shadow: 0 0 6px rgba(235, 208, 116, 0.9); }
-    .bulb-red { background: #e02040; box-shadow: 0 0 6px rgba(224, 32, 64, 0.85); }
-    .bulb-warm { background: #fff3c4; box-shadow: 0 0 6px rgba(255, 243, 196, 0.9); }
-
-    @keyframes gentleTwinkle {
-      0%, 100% { opacity: 0.55; transform: scale(0.9); }
-      50% { opacity: 1; transform: scale(1.15); }
+      background-repeat: repeat-x;
+      background-position: top center;
+      background-size: 160px 18px;
+      background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='18' viewBox='0 0 160 18'%3E%3Cpath d='M0 2 Q40 13 80 3 Q120 13 160 2' fill='none' stroke='%230d271b' stroke-width='5' stroke-linecap='round'/%3E%3Cpath d='M0 2 Q40 13 80 3 Q120 13 160 2' fill='none' stroke='%231b4d37' stroke-width='3.2' stroke-linecap='round'/%3E%3Cg stroke='%2316402d' stroke-width='1.3' stroke-linecap='round'%3E%3Cpath d='M8 5 l-4 5 M14 6 l-3 6 M22 8 l-3 6 M30 9 l-2 6 M38 10 l0 6 M46 10 l2 6 M54 9 l3 6 M62 7 l3 6 M70 5 l4 5 M90 5 l-4 5 M98 7 l-3 6 M106 9 l-3 6 M114 10 l-2 6 M122 10 l0 6 M130 9 l2 6 M138 8 l3 6 M146 6 l3 6 M152 5 l4 5'/%3E%3C/g%3E%3Cg stroke='%2329694b' stroke-width='1.1' stroke-linecap='round'%3E%3Cpath d='M12 4 l-2 5 M20 7 l-1 5 M28 8 l1 5 M36 9 l2 5 M44 9 l3 4 M52 8 l4 4 M60 6 l4 4 M96 6 l-4 4 M104 8 l-4 4 M112 9 l-3 4 M120 9 l-2 5 M128 8 l-1 5 M136 7 l1 5 M144 4 l2 5'/%3E%3C/g%3E%3Ccircle cx='39' cy='11' r='2.1' fill='%23b80e28'/%3E%3Ccircle cx='43' cy='12' r='2' fill='%23d91b38'/%3E%3Ccircle cx='41' cy='9' r='1.8' fill='%239c0a23'/%3E%3Ccircle cx='119' cy='11' r='2.1' fill='%23b80e28'/%3E%3Ccircle cx='123' cy='12' r='2' fill='%23d91b38'/%3E%3Ccircle cx='121' cy='9' r='1.8' fill='%239c0a23'/%3E%3Cpath d='M80 1 L82 4.5 L85.5 5 L82 6.5 L80 10 L78 6.5 L74.5 5 L78 4.5 Z' fill='%23d4af37'/%3E%3Ccircle cx='0' cy='3' r='2' fill='%23d4af37'/%3E%3Ccircle cx='160' cy='3' r='2' fill='%23d4af37'/%3E%3C/svg%3E");
+      filter: drop-shadow(0 2px 3px rgba(15, 44, 31, 0.25));
     }
 
     /* Hero Section */
@@ -221,7 +197,7 @@
       align-items: center;
       color: #fff;
       overflow: hidden;
-      padding: 132px 0 84px;
+      padding: 142px 0 84px;
     }
     .hero-bg {
       position: absolute;
@@ -945,7 +921,7 @@
       .nav-list { flex-direction: column; align-items: stretch; gap: 4px; }
       .nav-link { padding: 14px 18px; font-size: 16px; }
       .nav-cta { margin: 16px 0 0; text-align: center; }
-      .hero { padding: 120px 0 70px; min-height: auto; }
+      .hero { padding: 130px 0 70px; min-height: auto; }
       .hero-meta { gap: 18px; }
       .about-stats { grid-template-columns: 1fr; max-width: 360px; margin: 0 auto; }
       .floating-call-text { display: none; }
@@ -1019,10 +995,7 @@
       </nav>
     </div>
 
-    <div class="header-lights" aria-hidden="true">
-      <div class="header-lights-wire"></div>
-      <div class="header-lights-row" id="headerLightsRow"></div>
-    </div>
+    <div class="header-garland" aria-hidden="true"></div>
   </header>
 
   <!-- Hero -->
@@ -1657,21 +1630,7 @@
       var WEEKDAYS_NL = ['Zondag', 'Maandag', 'Dinsdag', 'Woensdag', 'Donderdag', 'Vrijdag', 'Zaterdag'];
 
       /* -----------------------------------------
-         2. Kerstlichtjes in de header
-         ----------------------------------------- */
-      var lightsRow = document.getElementById('headerLightsRow');
-      if (lightsRow) {
-        for (var b = 0; b < 24; b++) {
-          var bulb = document.createElement('span');
-          var colorClass = b % 3 === 0 ? 'bulb-gold' : b % 3 === 1 ? 'bulb-red' : 'bulb-warm';
-          bulb.className = 'light-bulb ' + colorClass;
-          bulb.style.animationDelay = ((b % 6) * 0.4) + 's';
-          lightsRow.appendChild(bulb);
-        }
-      }
-
-      /* -----------------------------------------
-         3. Mobiele navigatie & scroll-effecten
+         2. Mobiele navigatie & scroll-effecten
          ----------------------------------------- */
       var navToggle = document.getElementById('navToggle');
       var nav = document.getElementById('nav');
@@ -2007,64 +1966,92 @@
       var snowToggleText = document.getElementById('snowToggleText');
       var snowEnabled = true;
       var snowAnimId = 0;
+      var snowWidth = window.innerWidth || document.documentElement.clientWidth || 1280;
+      var snowHeight = window.innerHeight || document.documentElement.clientHeight || 720;
+      var snowDpr = Math.min(window.devicePixelRatio || 1, 2);
+      var flakes = [];
 
-      var prefersReducedMotion =
-        window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+      function updateCanvasSize() {
+        if (!canvas) return;
+        snowWidth = window.innerWidth || document.documentElement.clientWidth || 1280;
+        snowHeight = window.innerHeight || document.documentElement.clientHeight || 720;
+        snowDpr = Math.min(window.devicePixelRatio || 1, 2);
+        canvas.width = Math.floor(snowWidth * snowDpr);
+        canvas.height = Math.floor(snowHeight * snowDpr);
+        canvas.style.width = snowWidth + 'px';
+        canvas.style.height = snowHeight + 'px';
+      }
+
+      function initFlakes() {
+        var flakeCount = Math.min(115, Math.max(48, Math.floor(snowWidth / 15)));
+        flakes = [];
+        for (var i = 0; i < flakeCount; i++) {
+          flakes.push({
+            x: Math.random() * snowWidth,
+            y: Math.random() * snowHeight,
+            radius: Math.random() * 2.5 + 1.6,
+            speedY: Math.random() * 0.75 + 0.45,
+            speedX: (Math.random() - 0.5) * 0.3,
+            opacity: Math.random() * 0.4 + 0.48,
+            swayOffset: Math.random() * Math.PI * 2,
+            swaySpeed: Math.random() * 0.015 + 0.008,
+            isGold: i % 8 === 0
+          });
+        }
+      }
+
+      window.addEventListener('resize', function () {
+        updateCanvasSize();
+        if (snowEnabled && flakes.length === 0) {
+          initFlakes();
+        }
+      }, { passive: true });
 
       function startSnowfall() {
-        if (!canvas || prefersReducedMotion) return;
+        if (!canvas) return;
         var ctx = canvas.getContext('2d');
         if (!ctx) return;
 
-        canvas.style.display = 'block';
-        var width = (canvas.width = window.innerWidth);
-        var height = (canvas.height = window.innerHeight);
-
-        var flakeCount = Math.min(72, Math.max(36, Math.floor(width / 22)));
-        var flakes = [];
-        for (var i = 0; i < flakeCount; i++) {
-          flakes.push({
-            x: Math.random() * width,
-            y: Math.random() * height,
-            radius: Math.random() * 2.4 + 1.1,
-            speedY: Math.random() * 0.65 + 0.35,
-            speedX: (Math.random() - 0.5) * 0.25,
-            opacity: Math.random() * 0.45 + 0.25,
-            swayOffset: Math.random() * Math.PI * 2,
-            swaySpeed: Math.random() * 0.015 + 0.008,
-            isGold: i % 9 === 0
-          });
+        if (snowAnimId) {
+          window.cancelAnimationFrame(snowAnimId);
+          snowAnimId = 0;
         }
 
-        var handleResize = function () {
-          if (!canvas) return;
-          width = canvas.width = window.innerWidth;
-          height = canvas.height = window.innerHeight;
-        };
-        window.addEventListener('resize', handleResize, { passive: true });
+        canvas.style.display = 'block';
+        updateCanvasSize();
+        initFlakes();
 
         var tick = 0;
         function drawFrame() {
           if (!snowEnabled) return;
           tick += 1;
-          ctx.clearRect(0, 0, width, height);
+          ctx.setTransform(snowDpr, 0, 0, snowDpr, 0, 0);
+          ctx.clearRect(0, 0, snowWidth, snowHeight);
 
           for (var j = 0; j < flakes.length; j++) {
             var flake = flakes[j];
             flake.y += flake.speedY;
-            flake.x += flake.speedX + Math.sin(tick * flake.swaySpeed + flake.swayOffset) * 0.28;
+            flake.x += flake.speedX + Math.sin(tick * flake.swaySpeed + flake.swayOffset) * 0.32;
 
-            if (flake.y > height + 10) {
-              flake.y = -10;
-              flake.x = Math.random() * width;
+            if (flake.y > snowHeight + 12) {
+              flake.y = -12;
+              flake.x = Math.random() * snowWidth;
             }
-            if (flake.x > width + 10) flake.x = -10;
-            if (flake.x < -10) flake.x = width + 10;
+            if (flake.x > snowWidth + 12) flake.x = -12;
+            if (flake.x < -12) flake.x = snowWidth + 12;
+
+            // Subtiele rand zodat sneeuwvlokken ook op lichte achtergronden goed zichtbaar zijn
+            ctx.beginPath();
+            ctx.arc(flake.x, flake.y, flake.radius + 0.8, 0, Math.PI * 2);
+            ctx.fillStyle = flake.isGold
+              ? 'rgba(180, 138, 35, ' + (flake.opacity * 0.32) + ')'
+              : 'rgba(130, 155, 180, ' + (flake.opacity * 0.28) + ')';
+            ctx.fill();
 
             ctx.beginPath();
             ctx.arc(flake.x, flake.y, flake.radius, 0, Math.PI * 2);
             ctx.fillStyle = flake.isGold
-              ? 'rgba(232, 201, 106, ' + flake.opacity * 0.75 + ')'
+              ? 'rgba(235, 200, 95, ' + (flake.opacity * 0.85) + ')'
               : 'rgba(255, 255, 255, ' + flake.opacity + ')';
             ctx.fill();
           }
@@ -2082,7 +2069,10 @@
         }
         if (canvas) {
           var ctx = canvas.getContext('2d');
-          if (ctx) ctx.clearRect(0, 0, canvas.width, canvas.height);
+          if (ctx) {
+            ctx.setTransform(1, 0, 0, 1, 0, 0);
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+          }
           canvas.style.display = 'none';
         }
       }
@@ -2098,14 +2088,12 @@
         });
       }
 
-      if (snowEnabled && !prefersReducedMotion) {
-        startSnowfall();
-      }
+      startSnowfall();
 
       /* -----------------------------------------
          7. Reveal on Scroll animaties
          ----------------------------------------- */
-      if ('IntersectionObserver' in window && !prefersReducedMotion) {
+      if ('IntersectionObserver' in window) {
         var observer = new IntersectionObserver(
           function (entries) {
             entries.forEach(function (entry) {
